@@ -11,7 +11,9 @@
   },
   "dependencies": {
     "@cospired/i18n-iso-languages": "^4.2.0",
-    "google-translate-api-x": "^10.7.3"
+    "franc": "^6.2.0",
+    "google-translate-api-x": "^10.7.3",
+    "langs": "^2.0.0"
   },
   "keywords": []
 }
